@@ -1,0 +1,9 @@
+stages:
+  process_data:
+    cmd: python -m src.data_processing
+    deps:
+    - data/raw/data.csv
+    - src/data_processing.py
+    outs:
+    - data/processed/data.csv
+    - great_expectations/uncommitted/validations/data_suite/results.json
